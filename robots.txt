@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://penlick36.github.io/ssl-main-aoke-com-2/sitemap.xml
